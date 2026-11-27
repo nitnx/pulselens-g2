@@ -1,0 +1,23 @@
+{
+  "name": "pulselens-g2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PulseLens G2 — Zero-Pull Read-Write Decision HUD for Even Realities G2 Smart Glasses + R1 Ring",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "simulate": "npx @evenrealities/evenhub-simulator http://localhost:5173"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^5.4.0",
+    "vitest": "^3.0.0"
+  }
+}
